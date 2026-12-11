@@ -1,1 +1,0 @@
-# sprout-doggy-daycare
